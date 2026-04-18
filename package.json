@@ -1,0 +1,12 @@
+{
+  "name": "landing-page-fonoaudiologa",
+  "version": "1.0.0",
+  "description": "Landing page para fonoaudióloga",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx servor ./ 3000 --reload"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
